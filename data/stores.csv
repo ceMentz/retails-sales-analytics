@@ -1,0 +1,21 @@
+store_id,store_name,city,country,opening_date
+1,Vilnius Store 1,Vilnius,Lithuania,2024-03-31
+2,Vilnius Store 2,Vilnius,Lithuania,2021-12-31
+3,Klaipėda Store 3,Klaipėda,Lithuania,2021-08-19
+4,Kaunas Store 4,Kaunas,Lithuania,2024-09-05
+5,Kaunas Store 5,Kaunas,Lithuania,2022-09-12
+6,Kaunas Store 6,Kaunas,Lithuania,2022-07-27
+7,Vilnius Store 7,Vilnius,Lithuania,2022-06-23
+8,Tallinn Store 8,Tallinn,Estonia,2022-02-13
+9,Vilnius Store 9,Vilnius,Lithuania,2024-08-29
+10,Tallinn Store 10,Tallinn,Estonia,2021-12-18
+11,Riga Store 11,Riga,Latvia,2024-05-28
+12,Vilnius Store 12,Vilnius,Lithuania,2024-09-04
+13,Vilnius Store 13,Vilnius,Lithuania,2025-04-27
+14,Vilnius Store 14,Vilnius,Lithuania,2023-11-06
+15,Kaunas Store 15,Kaunas,Lithuania,2021-11-24
+16,Kaunas Store 16,Kaunas,Lithuania,2024-01-15
+17,Tallinn Store 17,Tallinn,Estonia,2023-04-28
+18,Tallinn Store 18,Tallinn,Estonia,2021-08-30
+19,Vilnius Store 19,Vilnius,Lithuania,2021-08-27
+20,Tallinn Store 20,Tallinn,Estonia,2021-12-04

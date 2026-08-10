@@ -1,0 +1,301 @@
+product_id,category_id,subcategory,product_name,brand,cost_price,selling_price,stock_quantity
+1,4,Office,SteelSeries Office,SteelSeries,62.48,88.64,154
+2,10,Router,Cisco Router,Cisco,346.07,540.81,42
+3,6,Flagship,Samsung Flagship,Samsung,427.6,540.67,16
+4,2,24 inch,AOC 24 inch,AOC,287.59,419.23,26
+5,1,Ultrabook,Apple Ultrabook,Apple,736.92,887.24,7
+6,9,Equipment,Canon Equipment,Canon,469.47,575.74,93
+7,4,Gaming,SteelSeries Gaming,SteelSeries,13.01,19.81,114
+8,2,24 inch,LG 24 inch,LG,310.37,435.09,33
+9,3,Wireless,Keychron Wireless,Keychron,48.1,72.14,149
+10,11,SSD,Seagate SSD,Seagate,161.64,251.47,236
+11,4,Wireless,Logitech Wireless,Logitech,46.47,54.84,182
+12,4,Wireless,SteelSeries Wireless,SteelSeries,82.18,103.5,98
+13,1,Gaming,Lenovo Gaming,Lenovo,719.07,1101.61,23
+14,12,Cable,Belkin Cable,Belkin,48.22,68.99,429
+15,8,Controllers,Razer Controllers,Razer,119.99,152.61,78
+16,5,Studio,Logitech Studio,Logitech,176.83,237.08,66
+17,4,Office,Logitech Office,Logitech,52.72,66.82,68
+18,3,Mechanical,Razer Mechanical,Razer,143.38,203.22,38
+19,7,Pro,Samsung Pro,Samsung,1021.78,1395.35,27
+20,1,Ultrabook,Dell Ultrabook,Dell,1596.85,2027.18,29
+21,11,SSD,Kingston SSD,Kingston,84.12,131.53,50
+22,12,Adapter,Baseus Adapter,Baseus,77.05,97.47,359
+23,2,Curved,Dell Curved,Dell,344.84,530.75,33
+24,3,Office,Razer Office,Razer,173.68,231.66,92
+25,1,Gaming,Dell Gaming,Dell,1630.44,2018.08,14
+26,4,Gaming,Logitech Gaming,Logitech,89.69,107.19,61
+27,12,Cable,Belkin Cable,Belkin,71.87,98.02,164
+28,3,Wireless,Razer Wireless,Razer,152.65,238.04,97
+29,10,Router,Cisco Router,Cisco,515.16,653.08,59
+30,4,Wireless,SteelSeries Wireless,SteelSeries,43.69,56.89,135
+31,8,Controllers,Logitech Controllers,Logitech,93.78,142.92,53
+32,1,Ultrabook,Asus Ultrabook,Asus,684.64,1045.17,7
+33,12,Cable,Baseus Cable,Baseus,25.29,30.6,269
+34,2,27 inch,LG 27 inch,LG,425.94,651.73,18
+35,12,Charger,Baseus Charger,Baseus,41.83,52.54,308
+36,4,Gaming,Logitech Gaming,Logitech,57.97,84.19,145
+37,8,Accessories,Logitech Accessories,Logitech,363.92,430.15,22
+38,1,Ultrabook,Apple Ultrabook,Apple,985.8,1208.95,12
+39,4,Office,Logitech Office,Logitech,43.81,62.1,111
+40,8,Accessories,Razer Accessories,Razer,253.11,310.43,80
+41,2,Curved,Samsung Curved,Samsung,727.67,899.46,15
+42,4,Wireless,Logitech Wireless,Logitech,43.12,65.99,142
+43,1,Gaming,HP Gaming,HP,490.58,703.23,30
+44,8,Controllers,Corsair Controllers,Corsair,346.1,442.23,72
+45,3,Wireless,Logitech Wireless,Logitech,45.47,73.98,124
+46,9,Equipment,HP Equipment,HP,193.9,316.56,81
+47,9,Printer,Brother Printer,Brother,71.5,98.35,43
+48,2,Curved,Samsung Curved,Samsung,558.2,796.36,46
+49,4,Office,SteelSeries Office,SteelSeries,11.89,19.17,189
+50,10,Switch,Asus Switch,Asus,427.69,656.91,60
+51,6,Budget,Apple Budget,Apple,602.29,784.31,29
+52,8,Accessories,Corsair Accessories,Corsair,64.08,84.84,22
+53,2,Curved,LG Curved,LG,290.74,348.9,14
+54,4,Wireless,Razer Wireless,Razer,25.51,31.56,117
+55,10,WiFi Extender,Asus WiFi Extender,Asus,36.32,45.16,34
+56,11,SSD,Samsung SSD,Samsung,99.1,120.5,240
+57,9,Scanner,HP Scanner,HP,188.94,289.49,63
+58,4,Office,SteelSeries Office,SteelSeries,75.95,104.56,104
+59,1,Ultrabook,Dell Ultrabook,Dell,893.58,1335.36,5
+60,6,Mid-range,Apple Mid-range,Apple,1007.17,1572.73,38
+61,9,Scanner,Brother Scanner,Brother,330.79,526.77,39
+62,9,Scanner,HP Scanner,HP,347.26,545.13,36
+63,1,Gaming,Lenovo Gaming,Lenovo,1636.79,2048.47,6
+64,6,Mid-range,Apple Mid-range,Apple,367.2,586.87,59
+65,9,Equipment,Canon Equipment,Canon,571.25,687.06,50
+66,3,Wireless,Logitech Wireless,Logitech,23.98,30.58,72
+67,7,Pro,Lenovo Pro,Lenovo,781.97,1172.9,35
+68,12,Adapter,Anker Adapter,Anker,72.1,88.5,213
+69,4,Wireless,Razer Wireless,Razer,37.59,47.05,98
+70,4,Office,Logitech Office,Logitech,24.06,35.28,57
+71,5,Studio,JBL Studio,JBL,211.2,274.33,88
+72,6,Flagship,Apple Flagship,Apple,954.05,1434.0,47
+73,5,Gaming,Sony Gaming,Sony,215.82,314.42,120
+74,6,Mid-range,Samsung Mid-range,Samsung,992.88,1578.72,46
+75,4,Gaming,Razer Gaming,Razer,53.69,89.42,177
+76,11,USB,Seagate USB,Seagate,194.82,300.07,160
+77,2,Curved,Dell Curved,Dell,312.98,385.44,29
+78,9,Equipment,Canon Equipment,Canon,278.23,397.13,57
+79,9,Printer,HP Printer,HP,340.2,407.38,42
+80,10,Switch,Asus Switch,Asus,249.0,308.01,34
+81,5,Wireless,Sony Wireless,Sony,301.76,401.45,61
+82,8,Controllers,Corsair Controllers,Corsair,313.92,431.33,31
+83,11,HDD,Samsung HDD,Samsung,163.68,215.87,135
+84,2,Curved,LG Curved,LG,306.88,382.81,19
+85,1,Business,Dell Business,Dell,1638.06,2175.9,29
+86,2,27 inch,AOC 27 inch,AOC,606.0,814.6,34
+87,8,Accessories,Corsair Accessories,Corsair,120.99,156.74,23
+88,7,Mini,Apple Mini,Apple,901.63,1164.93,24
+89,1,Business,Asus Business,Asus,1308.72,2076.21,9
+90,8,Chairs,Logitech Chairs,Logitech,444.6,593.7,66
+91,10,WiFi Extender,Asus WiFi Extender,Asus,265.91,321.65,43
+92,3,Wireless,Razer Wireless,Razer,99.49,126.27,137
+93,11,USB,Kingston USB,Kingston,134.7,204.15,162
+94,2,24 inch,Dell 24 inch,Dell,240.55,353.79,44
+95,2,24 inch,LG 24 inch,LG,250.18,323.45,23
+96,2,27 inch,AOC 27 inch,AOC,285.27,398.16,13
+97,4,Wireless,Razer Wireless,Razer,82.07,110.01,45
+98,10,Switch,Cisco Switch,Cisco,30.19,43.89,63
+99,7,Pro,Samsung Pro,Samsung,807.99,1097.02,29
+100,4,Gaming,Razer Gaming,Razer,31.5,43.66,139
+101,6,Mid-range,Google Mid-range,Google,1036.83,1327.49,39
+102,3,Office,Razer Office,Razer,21.7,31.07,102
+103,11,SSD,Samsung SSD,Samsung,167.51,264.24,168
+104,3,Wireless,Logitech Wireless,Logitech,72.02,110.3,71
+105,6,Budget,Samsung Budget,Samsung,1022.27,1265.21,26
+106,2,24 inch,AOC 24 inch,AOC,436.33,711.77,32
+107,4,Gaming,SteelSeries Gaming,SteelSeries,74.03,97.03,47
+108,4,Gaming,Logitech Gaming,Logitech,52.93,80.24,161
+109,11,USB,Samsung USB,Samsung,272.29,380.15,115
+110,6,Mid-range,Apple Mid-range,Apple,841.9,1069.78,17
+111,3,Mechanical,Keychron Mechanical,Keychron,129.16,155.2,103
+112,11,HDD,Kingston HDD,Kingston,245.39,377.76,201
+113,12,Cable,Baseus Cable,Baseus,15.2,19.17,450
+114,10,WiFi Extender,TP-Link WiFi Extender,TP-Link,382.23,556.54,42
+115,11,SSD,Kingston SSD,Kingston,145.47,212.27,157
+116,8,Controllers,Razer Controllers,Razer,439.86,579.61,68
+117,12,Adapter,Anker Adapter,Anker,18.88,25.85,433
+118,5,Studio,Logitech Studio,Logitech,283.87,396.34,113
+119,10,Switch,Cisco Switch,Cisco,486.33,602.13,20
+120,5,Gaming,JBL Gaming,JBL,286.01,385.22,105
+121,7,Mini,Samsung Mini,Samsung,540.35,793.17,25
+122,4,Wireless,Razer Wireless,Razer,41.61,50.74,110
+123,9,Equipment,HP Equipment,HP,531.83,855.85,72
+124,8,Accessories,Logitech Accessories,Logitech,334.38,439.12,72
+125,8,Accessories,Razer Accessories,Razer,163.36,233.0,41
+126,5,Studio,Logitech Studio,Logitech,154.87,209.75,64
+127,7,Pro,Lenovo Pro,Lenovo,463.06,596.95,18
+128,5,Gaming,JBL Gaming,JBL,61.9,95.5,35
+129,12,Charger,Baseus Charger,Baseus,17.44,26.66,347
+130,5,Studio,Logitech Studio,Logitech,357.71,489.24,56
+131,2,27 inch,LG 27 inch,LG,206.75,320.61,10
+132,12,Cable,Baseus Cable,Baseus,29.26,34.69,383
+133,5,Gaming,Logitech Gaming,Logitech,262.8,333.42,33
+134,1,Gaming,Asus Gaming,Asus,997.08,1404.1,10
+135,1,Gaming,Lenovo Gaming,Lenovo,536.91,871.13,20
+136,2,24 inch,Samsung 24 inch,Samsung,193.99,261.9,29
+137,2,24 inch,LG 24 inch,LG,400.28,568.55,48
+138,10,WiFi Extender,TP-Link WiFi Extender,TP-Link,240.74,291.05,34
+139,10,Switch,Cisco Switch,Cisco,255.43,415.3,62
+140,2,Curved,LG Curved,LG,235.86,308.27,20
+141,4,Office,Logitech Office,Logitech,13.74,22.88,155
+142,12,Adapter,Baseus Adapter,Baseus,23.82,36.21,461
+143,5,Wireless,Logitech Wireless,Logitech,47.89,72.74,53
+144,11,USB,Seagate USB,Seagate,211.38,325.48,79
+145,9,Equipment,HP Equipment,HP,117.71,176.64,38
+146,2,24 inch,Samsung 24 inch,Samsung,557.43,744.47,46
+147,5,Gaming,JBL Gaming,JBL,172.79,255.6,71
+148,5,Studio,Logitech Studio,Logitech,165.66,267.15,25
+149,7,Standard,Lenovo Standard,Lenovo,560.65,924.46,17
+150,11,USB,Seagate USB,Seagate,324.06,381.3,222
+151,5,Gaming,Logitech Gaming,Logitech,251.74,391.03,86
+152,11,HDD,Kingston HDD,Kingston,66.4,88.97,212
+153,8,Controllers,Razer Controllers,Razer,178.31,260.94,23
+154,3,Wireless,Keychron Wireless,Keychron,121.7,181.08,150
+155,7,Mini,Lenovo Mini,Lenovo,506.11,745.79,20
+156,2,Curved,AOC Curved,AOC,461.44,768.7,44
+157,8,Accessories,Corsair Accessories,Corsair,122.58,177.54,73
+158,11,SSD,Kingston SSD,Kingston,71.78,97.35,123
+159,8,Controllers,Logitech Controllers,Logitech,120.71,143.14,40
+160,12,Adapter,Anker Adapter,Anker,43.97,59.58,147
+161,4,Wireless,Logitech Wireless,Logitech,87.19,114.44,79
+162,8,Controllers,Logitech Controllers,Logitech,230.32,344.61,71
+163,8,Controllers,Razer Controllers,Razer,255.16,366.66,75
+164,12,Cable,Anker Cable,Anker,27.8,34.86,312
+165,6,Budget,Google Budget,Google,910.65,1357.74,29
+166,10,WiFi Extender,Asus WiFi Extender,Asus,231.39,363.16,49
+167,8,Controllers,Corsair Controllers,Corsair,270.06,367.0,68
+168,6,Mid-range,Apple Mid-range,Apple,398.24,572.39,59
+169,7,Standard,Apple Standard,Apple,849.01,1093.65,35
+170,7,Pro,Samsung Pro,Samsung,878.12,1150.87,14
+171,8,Accessories,Razer Accessories,Razer,255.05,341.19,22
+172,8,Chairs,Razer Chairs,Razer,334.18,553.43,28
+173,7,Mini,Lenovo Mini,Lenovo,230.49,289.79,18
+174,6,Mid-range,Google Mid-range,Google,487.75,786.6,31
+175,11,HDD,Seagate HDD,Seagate,289.49,382.57,244
+176,8,Accessories,Logitech Accessories,Logitech,264.19,401.08,46
+177,4,Gaming,SteelSeries Gaming,SteelSeries,37.83,60.57,65
+178,8,Chairs,Razer Chairs,Razer,143.14,235.72,51
+179,1,Gaming,Lenovo Gaming,Lenovo,803.29,1262.26,21
+180,7,Pro,Lenovo Pro,Lenovo,739.53,1151.02,12
+181,10,WiFi Extender,Cisco WiFi Extender,Cisco,355.59,490.87,52
+182,3,Wireless,Logitech Wireless,Logitech,120.48,168.53,115
+183,1,Gaming,Apple Gaming,Apple,1097.64,1716.42,19
+184,6,Budget,Google Budget,Google,785.56,1112.57,26
+185,8,Accessories,Corsair Accessories,Corsair,487.73,599.67,23
+186,4,Office,Razer Office,Razer,35.51,52.69,115
+187,1,Gaming,Apple Gaming,Apple,581.3,712.15,29
+188,12,Charger,Anker Charger,Anker,62.29,77.07,246
+189,4,Wireless,SteelSeries Wireless,SteelSeries,24.61,38.0,104
+190,11,USB,Seagate USB,Seagate,176.76,278.72,74
+191,11,SSD,Seagate SSD,Seagate,97.58,137.39,198
+192,6,Flagship,Google Flagship,Google,250.43,371.68,57
+193,7,Mini,Apple Mini,Apple,263.51,358.59,21
+194,9,Scanner,Brother Scanner,Brother,502.1,755.9,81
+195,5,Wireless,Logitech Wireless,Logitech,293.97,409.95,29
+196,3,Office,Logitech Office,Logitech,158.82,187.95,138
+197,9,Printer,Canon Printer,Canon,435.76,722.08,88
+198,2,27 inch,AOC 27 inch,AOC,502.8,654.62,47
+199,7,Standard,Lenovo Standard,Lenovo,217.3,330.02,10
+200,10,Switch,Asus Switch,Asus,422.09,644.07,19
+201,11,USB,Kingston USB,Kingston,94.66,134.83,85
+202,1,Gaming,Dell Gaming,Dell,1380.02,2193.89,12
+203,9,Scanner,HP Scanner,HP,334.38,435.6,89
+204,7,Pro,Lenovo Pro,Lenovo,880.43,1071.92,30
+205,2,Curved,AOC Curved,AOC,382.15,456.09,12
+206,12,Cable,Belkin Cable,Belkin,41.8,49.9,285
+207,2,Curved,Dell Curved,Dell,628.96,826.27,13
+208,7,Mini,Samsung Mini,Samsung,1140.21,1361.85,36
+209,8,Chairs,Razer Chairs,Razer,144.6,190.3,12
+210,1,Business,Lenovo Business,Lenovo,1739.48,2183.23,11
+211,2,Curved,LG Curved,LG,255.0,311.96,31
+212,3,Mechanical,Razer Mechanical,Razer,73.93,87.39,46
+213,9,Printer,Canon Printer,Canon,117.13,143.44,36
+214,1,Business,Lenovo Business,Lenovo,956.21,1583.28,13
+215,1,Ultrabook,HP Ultrabook,HP,836.69,1331.44,7
+216,8,Controllers,Corsair Controllers,Corsair,217.59,346.88,74
+217,4,Gaming,SteelSeries Gaming,SteelSeries,75.57,91.36,173
+218,5,Studio,JBL Studio,JBL,297.42,483.45,81
+219,7,Pro,Samsung Pro,Samsung,256.42,329.55,24
+220,2,27 inch,Samsung 27 inch,Samsung,373.69,606.22,27
+221,10,WiFi Extender,Asus WiFi Extender,Asus,273.83,401.92,53
+222,9,Scanner,Canon Scanner,Canon,339.43,479.72,34
+223,11,USB,Seagate USB,Seagate,192.15,293.92,165
+224,4,Wireless,Razer Wireless,Razer,71.28,101.88,64
+225,6,Budget,Samsung Budget,Samsung,796.16,1147.9,19
+226,11,SSD,Kingston SSD,Kingston,33.97,54.67,160
+227,2,24 inch,Dell 24 inch,Dell,423.54,567.28,45
+228,9,Equipment,Canon Equipment,Canon,105.94,153.9,74
+229,12,Adapter,Anker Adapter,Anker,44.05,64.04,395
+230,9,Printer,HP Printer,HP,399.04,608.23,33
+231,6,Budget,Google Budget,Google,271.27,405.1,24
+232,7,Pro,Lenovo Pro,Lenovo,712.21,936.29,10
+233,10,WiFi Extender,Asus WiFi Extender,Asus,139.68,216.52,59
+234,5,Wireless,JBL Wireless,JBL,35.0,42.81,92
+235,11,SSD,Kingston SSD,Kingston,56.05,73.91,57
+236,2,27 inch,LG 27 inch,LG,318.54,464.87,33
+237,5,Wireless,Logitech Wireless,Logitech,294.79,397.34,30
+238,1,Business,HP Business,HP,1121.78,1831.65,7
+239,5,Studio,JBL Studio,JBL,176.7,235.05,73
+240,5,Studio,Sony Studio,Sony,65.34,92.36,56
+241,11,USB,Seagate USB,Seagate,157.13,204.92,61
+242,4,Office,Razer Office,Razer,13.51,20.75,94
+243,3,Wireless,Keychron Wireless,Keychron,59.49,98.83,125
+244,7,Mini,Apple Mini,Apple,509.2,656.25,26
+245,9,Scanner,Brother Scanner,Brother,90.73,111.26,25
+246,7,Standard,Apple Standard,Apple,1064.58,1305.39,28
+247,7,Standard,Lenovo Standard,Lenovo,740.63,1051.4,13
+248,7,Standard,Apple Standard,Apple,339.99,406.25,24
+249,12,Cable,Belkin Cable,Belkin,30.88,49.3,323
+250,10,WiFi Extender,Cisco WiFi Extender,Cisco,75.15,91.91,62
+251,6,Budget,Apple Budget,Apple,805.94,1301.81,50
+252,2,27 inch,LG 27 inch,LG,347.01,413.32,19
+253,4,Gaming,Logitech Gaming,Logitech,26.94,41.88,79
+254,11,SSD,Samsung SSD,Samsung,288.78,381.49,168
+255,10,Switch,Asus Switch,Asus,401.68,489.55,56
+256,11,HDD,Seagate HDD,Seagate,263.68,348.41,88
+257,8,Controllers,Razer Controllers,Razer,209.43,309.95,45
+258,10,Switch,TP-Link Switch,TP-Link,253.99,374.84,43
+259,1,Gaming,Dell Gaming,Dell,1205.88,1947.54,7
+260,10,WiFi Extender,Asus WiFi Extender,Asus,218.88,293.76,65
+261,12,Adapter,Anker Adapter,Anker,68.21,91.81,196
+262,6,Budget,Google Budget,Google,778.03,926.85,38
+263,2,Curved,Dell Curved,Dell,162.4,213.25,12
+264,4,Wireless,SteelSeries Wireless,SteelSeries,87.03,119.05,196
+265,3,Wireless,Keychron Wireless,Keychron,161.35,231.54,129
+266,6,Mid-range,Google Mid-range,Google,242.99,320.69,31
+267,2,24 inch,Dell 24 inch,Dell,396.02,568.47,26
+268,12,Charger,Baseus Charger,Baseus,60.54,88.6,398
+269,11,HDD,Samsung HDD,Samsung,105.35,137.89,219
+270,7,Pro,Apple Pro,Apple,652.61,1050.6,27
+271,7,Standard,Lenovo Standard,Lenovo,902.48,1175.82,36
+272,12,Charger,Baseus Charger,Baseus,14.13,18.41,360
+273,6,Budget,Apple Budget,Apple,558.78,666.97,31
+274,8,Accessories,Razer Accessories,Razer,383.24,599.99,47
+275,2,Curved,Samsung Curved,Samsung,318.67,402.57,18
+276,10,Router,Cisco Router,Cisco,118.82,147.08,64
+277,10,WiFi Extender,TP-Link WiFi Extender,TP-Link,231.09,328.86,58
+278,12,Adapter,Anker Adapter,Anker,51.19,64.95,329
+279,4,Gaming,SteelSeries Gaming,SteelSeries,38.09,47.49,160
+280,4,Office,Razer Office,Razer,96.84,114.45,158
+281,5,Studio,JBL Studio,JBL,237.85,282.63,45
+282,10,Switch,TP-Link Switch,TP-Link,53.61,74.44,38
+283,9,Equipment,HP Equipment,HP,625.04,769.01,56
+284,2,27 inch,LG 27 inch,LG,354.69,486.99,37
+285,2,27 inch,LG 27 inch,LG,677.31,813.47,36
+286,1,Ultrabook,Apple Ultrabook,Apple,878.3,1260.94,7
+287,6,Flagship,Apple Flagship,Apple,424.98,680.22,55
+288,11,SSD,Kingston SSD,Kingston,48.56,72.29,170
+289,12,Charger,Anker Charger,Anker,39.37,52.22,140
+290,1,Business,Lenovo Business,Lenovo,1439.34,1952.44,28
+291,10,Switch,Asus Switch,Asus,76.19,113.38,34
+292,2,24 inch,Samsung 24 inch,Samsung,371.19,464.87,39
+293,2,27 inch,Samsung 27 inch,Samsung,360.99,597.55,42
+294,10,WiFi Extender,TP-Link WiFi Extender,TP-Link,95.32,134.76,54
+295,6,Mid-range,Apple Mid-range,Apple,622.35,812.37,15
+296,9,Printer,Canon Printer,Canon,633.26,860.39,84
+297,9,Scanner,HP Scanner,HP,484.02,792.33,69
+298,6,Mid-range,Samsung Mid-range,Samsung,216.76,271.93,32
+299,4,Office,SteelSeries Office,SteelSeries,64.2,80.97,125
+300,3,Wireless,Logitech Wireless,Logitech,118.78,147.85,52
